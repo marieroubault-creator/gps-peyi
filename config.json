@@ -1,0 +1,162 @@
+{
+  "reponses": [
+    {
+      "texte": "Oui, beaucoup",
+      "points": 2
+    },
+    {
+      "texte": "Un peu",
+      "points": 1
+    },
+    {
+      "texte": "Pas vraiment",
+      "points": 0
+    }
+  ],
+  "profils": {
+    "R": {
+      "nom": "Concret et manuel",
+      "pistes": "bâtiment, mécanique, agriculture, pêche, cuisine"
+    },
+    "I": {
+      "nom": "Curieux et analytique",
+      "pistes": "numérique, environnement, laboratoire, maintenance technique"
+    },
+    "A": {
+      "nom": "Créatif",
+      "pistes": "artisanat, mode, audiovisuel, communication, culture"
+    },
+    "S": {
+      "nom": "Tourné vers les autres",
+      "pistes": "aide à la personne, santé, animation, enseignement"
+    },
+    "E": {
+      "nom": "Entreprenant",
+      "pistes": "commerce, vente, tourisme, création d’activité"
+    },
+    "C": {
+      "nom": "Organisé et rigoureux",
+      "pistes": "secrétariat, comptabilité, logistique, accueil administratif"
+    }
+  },
+  "personnages": [
+    {
+      "modele": "pnj1",
+      "nom": "Maryse",
+      "theme": "Travailler avec les autres",
+      "video": "videos/pnj1.mp4",
+      "x": -3.7,
+      "z": 6,
+      "angle": 1.9,
+      "attente": "Look around",
+      "intro": "Bonjour ! Avant de chercher une formation, parlons de vous et des autres.",
+      "merci": "Merci, je vous connais un peu mieux. Kévin est dans la rue, et Nadège vous attend à l’étage de la maison rose : poussez la porte verte !",
+      "questions": [
+        {
+          "texte": "Aimez-vous travailler en équipe ?",
+          "profil": "S",
+          "court": "Travail en équipe"
+        },
+        {
+          "texte": "Aimez-vous aider ou conseiller les gens ?",
+          "profil": "S",
+          "court": "Aider et conseiller"
+        },
+        {
+          "texte": "Aimez-vous convaincre ou vendre ?",
+          "profil": "E",
+          "court": "Convaincre et vendre"
+        },
+        {
+          "texte": "Aimez-vous prendre des décisions et mener un groupe ?",
+          "profil": "E",
+          "court": "Décider et mener un groupe"
+        },
+        {
+          "texte": "Aimez-vous accueillir le public et le renseigner avec méthode ?",
+          "profil": "C",
+          "court": "Accueillir avec méthode"
+        }
+      ]
+    },
+    {
+      "modele": "pnj2",
+      "nom": "Kévin",
+      "theme": "Les mains et le terrain",
+      "video": "videos/pnj2.mp4",
+      "x": 3.7,
+      "z": -3,
+      "angle": -1.9,
+      "attente": "Texting",
+      "intro": "Salut ! Plutôt les mains dans le concret, ou pas du tout ?",
+      "merci": "C’est noté. Dernière étape : entrez dans la maison rose, montez l’escalier, Nadège est à l’étage.",
+      "questions": [
+        {
+          "texte": "Êtes-vous manuel : réparer, construire, bricoler ?",
+          "profil": "R",
+          "court": "Réparer, construire, bricoler"
+        },
+        {
+          "texte": "Aimez-vous travailler dehors ?",
+          "profil": "R",
+          "court": "Travailler dehors"
+        },
+        {
+          "texte": "Aimez-vous comprendre comment les choses fonctionnent ?",
+          "profil": "I",
+          "court": "Comprendre le fonctionnement"
+        },
+        {
+          "texte": "Aimez-vous créer, dessiner ou décorer ?",
+          "profil": "A",
+          "court": "Créer, dessiner, décorer"
+        },
+        {
+          "texte": "Aimez-vous cuisiner ou fabriquer quelque chose de vos mains ?",
+          "profil": "R",
+          "court": "Cuisiner, fabriquer"
+        }
+      ]
+    },
+    {
+      "modele": "pnj3",
+      "nom": "Nadège",
+      "theme": "Vos envies et votre méthode",
+      "video": "videos/pnj3.mp4",
+      "x": -8.5,
+      "z": -11.5,
+      "angle": 1.57,
+      "attente": "Lean on wall",
+      "intro": "Bonjour. Dernière rencontre ou première, parlons de votre façon de travailler.",
+      "merci": "Merci pour vos réponses.",
+      "questions": [
+        {
+          "texte": "Aimez-vous que les choses soient bien rangées et planifiées ?",
+          "profil": "C",
+          "court": "Ranger et planifier"
+        },
+        {
+          "texte": "Êtes-vous à l’aise avec les chiffres, les dossiers ou l’ordinateur ?",
+          "profil": "C",
+          "court": "Chiffres, dossiers, ordinateur"
+        },
+        {
+          "texte": "Aimez-vous chercher la solution à un problème compliqué ?",
+          "profil": "I",
+          "court": "Résoudre un problème"
+        },
+        {
+          "texte": "Aimez-vous imaginer des idées nouvelles ?",
+          "profil": "A",
+          "court": "Imaginer des idées"
+        },
+        {
+          "texte": "Aimeriez-vous un jour lancer votre propre activité ?",
+          "profil": "E",
+          "court": "Lancer mon activité"
+        }
+      ],
+      "etage": 1
+    }
+  ]
+}
